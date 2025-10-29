@@ -1,0 +1,32 @@
+.tag-container {
+  padding: 20px;
+}
+
+#tagInput {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#addTagBtn {
+  padding: 8px 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#addTagBtn:hover {
+  background-color: #2ecc71;
+}
+
+#tagList {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+#tagList li {
+  margin-bottom: 5px;
+  color: #2c3e50;
+}

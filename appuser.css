@@ -1,0 +1,26 @@
+.appuser-container {
+  padding: 20px;
+}
+
+#addUserBtn {
+  padding: 10px 15px;
+  background-color: #2980b9;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#addUserBtn:hover {
+  background-color: #3498db;
+}
+
+#userList {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+#userList li {
+  margin-bottom: 5px;
+  color: #2c3e50;
+}
